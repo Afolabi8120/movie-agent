@@ -12,10 +12,6 @@ A Node.js Express API that provides detailed movie information using the OMDB AP
 ## Technologies Used
 
 - **Backend:** Node.js, Express.js
-- **Database:** MongoDB Atlas (Cloud)
-- **Image Processing:** Sharp/SVG generation
-- **HTTP Client:** Axios
-- **Security:** Helmet, CORS
 - **Environment Management:** Dotenv
 
 ## Getting Started
